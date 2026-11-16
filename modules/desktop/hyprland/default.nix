@@ -9,6 +9,8 @@
 let
   inherit (lib) optional;
   inherit (import ../../../hosts/${host}/variables.nix) bar;
+  # nixpkgs the hyprland flake is built against (not followed, to keep its cachix)
+  hyprlandPkgs = inputs.hyprland.inputs.nixpkgs.legacyPackages.${pkgs.stdenv.hostPlatform.system};
 in
 {
   imports = [
@@ -58,6 +60,13 @@ in
     portalPackage =
       inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.xdg-desktop-portal-hyprland;
     # withUWSM = true;
+  };
+
+  # Mesa must match the one Hyprland links against, otherwise libgbm fails to
+  # load the system GBM backend and Hyprland aborts at startup.
+  hardware.graphics = {
+    package = hyprlandPkgs.mesa;
+    package32 = hyprlandPkgs.pkgsi686Linux.mesa;
   };
 
   home-manager.sharedModules = [
