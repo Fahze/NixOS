@@ -22,6 +22,12 @@
       PLATFORM_PROFILE_ON_AC = "performance";
       PLATFORM_PROFILE_ON_BAT = "balanced";
 
+      # Wi-Fi power save (applied through iw). TLP has no _ON_SAV variant here:
+      # performance uses _ON_AC, balanced and power-saver both use _ON_BAT.
+      # These are TLP's defaults, written out so the behaviour is visible.
+      WIFI_PWR_ON_AC = "off";
+      WIFI_PWR_ON_BAT = "on";
+
       # Protect battery (single battery: BAT0 only)
       START_CHARGE_THRESH_BAT0 = 82;
       STOP_CHARGE_THRESH_BAT0 = 90;
