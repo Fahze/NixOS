@@ -1,8 +1,12 @@
 {
   pkgs,
   lib,
+  host,
   ...
 }:
+let
+  vars = import ../../hosts/${host}/variables.nix;
+in
 {
   nixpkgs.config.allowUnfreePredicate =
     pkg:
@@ -14,6 +18,11 @@
   hardware.graphics = {
     enable = true;
     enable32Bit = true;
+  };
+  # Razer mouse control (DPI) through the openrazer kernel driver and daemon.
+  hardware.openrazer = {
+    enable = true;
+    users = [ vars.username ]; # adds the user to the openrazer group
   };
   environment.systemPackages = with pkgs; [
     lutris
