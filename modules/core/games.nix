@@ -1,6 +1,5 @@
 {
   pkgs,
-  lib,
   host,
   ...
 }:
@@ -8,13 +7,6 @@ let
   vars = import ../../hosts/${host}/variables.nix;
 in
 {
-  nixpkgs.config.allowUnfreePredicate =
-    pkg:
-    builtins.elem (lib.getName pkg) [
-      "steam"
-      "steam-original"
-      "steam-run"
-    ];
   hardware.graphics = {
     enable = true;
     enable32Bit = true;
