@@ -28,9 +28,9 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd(bar)
 	hl.exec_cmd("hypridle")
 	hl.exec_cmd("nm-applet --indicator")
+	hl.exec_cmd("cliphist wipe") -- start each session with an empty clipboard history
 	hl.exec_cmd("wl-paste --type text --watch cliphist store") -- clipboard store text data
 	hl.exec_cmd("wl-paste --type image --watch cliphist store") -- clipboard store image data
-	hl.exec_cmd("rm '$XDG_CACHE_HOME/cliphist/db'")
 	hl.exec_cmd(batterynotify)
 end)
 
