@@ -23,11 +23,7 @@ in
         source = ./launchers;
         recursive = true;
       };
-      xdg.configFile."rofi/colors" = {
-        source = ./colors;
-        recursive = true;
-      };
-      # Generated from the central palette (the other color files stay static).
+      # Generated from the central palette; every launcher imports it.
       xdg.configFile."rofi/colors/catppuccin.rasi".text = ''
         * {
             background:     ${palette.hex.base}ff;
