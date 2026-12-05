@@ -93,7 +93,7 @@ pkgs.writeShellScriptBin "keybinds-yad" ''
     "SUPER CTRL L" "Lock screen" "loginctl lock-session" \
     "SUPER ALT L" "Lock screen" "loginctl lock-session" \
     "SUPER Backspace" "Power menu" "wlogout -b 5" \
-    "CTRL Escape" "Toggle Bar" "pkill waybar|hyprpanel || waybar|hyprpanel" \
+    "CTRL Escape" "Toggle Bar" "pkill waybar || waybar" \
     "SUPER CTRL mouse_down" "zoom in" "zoom in" \
     "SUPER CTRL mouse_up" "zoom out" "zoom out" \
     "SUPER SHIFT N" "Open notification panel" "swaync-client -t -sw" \
@@ -105,7 +105,7 @@ pkgs.writeShellScriptBin "keybinds-yad" ''
     "SUPER U" "Rebuild system" "$_terminal -e rebuild" \
     "SUPER ALT G" "Enable game mode" "gamemode" \
     "SUPER V" "Clipboard manager" "clipmanager" \
-    "SUPER SHIFT M" "Online music" "rofimusic" \
+    "SUPER M" "Online music" "rofimusic" \
     "SUPER SHIFT R" "Screen record (select area)" "screen-record a" \
     "SUPER CTRL R" "Screen record (select monitor)" "screen-record m" \
     "SUPER P" "Screenshot (select area)" "screenshot s" \
