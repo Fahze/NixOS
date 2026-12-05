@@ -24,7 +24,6 @@ in
           FastConnectable = true;
           Experimental = true;
           KernelExperimental = true;
-          JustWorksRepairing = "always";
           SecureConnections = "on";
         };
         GATT = {
