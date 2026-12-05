@@ -27,9 +27,6 @@ in
     ../../modules/core/system.nix
     ../../modules/core/users.nix
     ../../modules/core/xdg.nix
-    # ../../modules/core/syncthing.nix
-    # ../../modules/core/jellyfin.nix
-    # ../../modules/core/dlna.nix
     ../../modules/core/flatpak.nix
     # ../../modules/core/virtualisation.nix
 
