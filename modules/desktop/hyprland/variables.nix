@@ -34,7 +34,6 @@ let
   editorCommand = editorCommands.${editor} or "code";
 
   # Import script modules
-  # autowaybar = pkgs.callPackage ./scripts/autowaybar.nix { };
   autoclicker = pkgs.callPackage ./scripts/autoclicker.nix { };
   batterynotify = pkgs.callPackage ./scripts/batterynotify.nix { };
   clipmanager = pkgs.callPackage ./scripts/clipmanager.nix { };
@@ -42,8 +41,6 @@ let
   gamemode = pkgs.callPackage ./scripts/gamemode.nix { };
   keyboardswitch = pkgs.callPackage ./scripts/keyboardswitch.nix { };
   keybinds-yad = pkgs.callPackage ./scripts/keybinds-yad.nix { };
-  # keybinds-rofi = pkgs.callPackage ./scripts/keybinds-yad.nix { };
-  # mediactrl = pkgs.callPackage ./scripts/mediactrl.nix { };
   launcher = pkgs.callPackage ../../scripts/launcher.nix {
     inherit
       lib
