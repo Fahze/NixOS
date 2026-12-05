@@ -52,7 +52,7 @@ in
     ../../modules/programs/cli/git
     ../../modules/programs/cli/lazygit
     ../../modules/programs/cli/btop
-    # ../../modules/programs/cli/fastfetch
+    ../../modules/programs/cli/fastfetch
     ../../modules/programs/media/discord
     ../../modules/programs/media/spicetify
     ../../modules/programs/media/zathura
