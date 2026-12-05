@@ -26,10 +26,6 @@
       url = "github:yokoffing/Betterfox";
       flake = false;
     };
-    thunderbird-catppuccin = {
-      url = "github:catppuccin/thunderbird";
-      flake = false;
-    };
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
       inputs = {

@@ -519,7 +519,6 @@
         "nixpkgs-stable": "nixpkgs-stable",
         "sops-nix": "sops-nix",
         "spicetify-nix": "spicetify-nix",
-        "thunderbird-catppuccin": "thunderbird-catppuccin",
         "zen-browser": "zen-browser"
       }
     },
@@ -591,22 +590,6 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
-        "type": "github"
-      }
-    },
-    "thunderbird-catppuccin": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1792762678,
-        "narHash": "sha256-ScuymVAaJ0FL6hJkHIiGuPI15XJsq+6Y/qKm/nUUNp4=",
-        "owner": "catppuccin",
-        "repo": "thunderbird",
-        "rev": "575ab278460137dba10c1a23d00af0bc583fe509",
-        "type": "github"
-      },
-      "original": {
-        "owner": "catppuccin",
-        "repo": "thunderbird",
         "type": "github"
       }
     },
