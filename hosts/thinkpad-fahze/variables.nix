@@ -1,11 +1,7 @@
 {
   username = "fahze";
 
-  # Desktop Environment
-  desktop = "hyprland"; # hyprland, i3, gnome, plasma6
-
   # Theme & Appearance
-  bar = "waybar"; # waybar, noctalia, wayle
   waybarTheme = "stylish"; # stylish, minimal
   sddmTheme = "jake_the_dog"; # astronaut, black_hole, purple_leaves, jake_the_dog, hyprland_kath
   catppuccinFlavor = "macchiato"; # latte, frappe, macchiato, mocha
@@ -14,19 +10,17 @@
   hyprlockWallpaper = "kurzgesagt-galaxies.webp";
 
   # Default Applications
-  terminal = "kitty"; # kitty, alacritty, wezterm
-  editor = "vscode"; # nixvim, zed, vscode, helix, doom-emacs, nvchad, neovim
+  terminal = "kitty"; # kitty (only terminal module)
+  editor = "vscode"; # vscode, zed, neovim
   terminalEditor = "nvim"; # $EDITOR: used by git commit, sudoedit... (must run in a terminal)
-  browser = "zen-beta"; # zen-beta, firefox, floorp
-  fileManager = "thunar"; # yazi, lf, thunar
+  browser = "zen-beta"; # zen-beta (only browser module)
+  fileManager = "thunar"; # thunar, lf
   shell = "zsh"; # bash, zsh
   games = true; # Enable/Disable gaming module
 
   # Hardware (Lenovo ThinkPad P14s Gen 5 AMD)
   hostname = "thinkpad-fahze";
-  videoDriver = "amdgpu"; # nvidia, amdgpu, intel
   bluetoothSupport = true; # Whether your motherboard supports bluetooth
-  batterySupport = true; # Whether device has a battery (laptop)
 
   # Localization
   timezone = "Europe/Paris";

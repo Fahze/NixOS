@@ -34,8 +34,8 @@ in
     ../../modules/hardware/laptop.nix
     ../../modules/dev/docker.nix
     ../../modules/dev/languages.nix
-    ../../modules/hardware/video/${vars.videoDriver}.nix
-    ../../modules/desktop/${vars.desktop}
+    ../../modules/hardware/video/amdgpu.nix
+    ../../modules/desktop/hyprland
     ../../modules/programs/browser/${vars.browser}
     ../../modules/programs/terminal/${vars.terminal}
     ../../modules/programs/editor/vscode # default editor (editor = "vscode")
