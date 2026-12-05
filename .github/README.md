@@ -2,10 +2,8 @@
 
 Personal NixOS flake for my Lenovo ThinkPad P14s Gen 5 AMD (host `thinkpad-fahze`, user `fahze`).
 
-This repository is a fork of [Sly-Harvey/NixOS](https://github.com/Sly-Harvey/NixOS) (MIT),
-reworked for a single laptop. See [Credits](#credits).
-
-> **Status:** work in progress. The configuration evaluates, but the host has not been installed yet.
+Originally based on [Sly-Harvey/NixOS](https://github.com/Sly-Harvey/NixOS) (MIT), now maintained
+independently and trimmed down to this single laptop. See [Credits](#credits).
 
 ## What it sets up
 
@@ -27,16 +25,16 @@ reworked for a single laptop. See [Credits](#credits).
 | `flake.nix` | Inputs and the `thinkpad-fahze` host |
 | `hosts/thinkpad-fahze/` | `variables.nix`, `configuration.nix`, `hardware-configuration.nix`, `host-packages.nix` |
 | `modules/core/` | System basics: boot, users, secrets, network, shell, services |
-| `modules/hardware/` | Laptop, GPU drivers |
-| `modules/desktop/` | Desktop environments (Hyprland is the one in use) |
-| `modules/programs/` | Applications, selected by variables (terminal, editor, browser...) |
+| `modules/hardware/` | Laptop settings, AMD GPU |
+| `modules/desktop/` | Hyprland: Lua config, waybar, swaync, rofi, hyprlock/hypridle, scripts |
+| `modules/programs/` | Applications (browser, terminal, editors, file managers, CLI tools, media) |
 | `modules/themes/` | Catppuccin palette, GTK/Qt theme, wallpapers |
 | `modules/dev/` | Docker and language toolchains |
 | `secrets/`, `.sops.yaml` | Encrypted secrets and their recipients |
 | `docs/INSTALL.md` | Installation guide (French) |
 
-Most choices are variables in [`hosts/thinkpad-fahze/variables.nix`](../hosts/thinkpad-fahze/variables.nix)
-(desktop, bar, terminal, editor, browser, keyboard layouts, locale, theme...).
+Per-host settings live in [`hosts/thinkpad-fahze/variables.nix`](../hosts/thinkpad-fahze/variables.nix)
+(default applications, keyboard layouts, locale, theme, wallpapers...).
 
 ## Install
 
@@ -48,8 +46,9 @@ Full guide, including the manual steps: [`docs/INSTALL.md`](../docs/INSTALL.md) 
 ## Daily use
 
 ```bash
-rebuild                                   # nixos-rebuild switch for this host
-sudo nixos-rebuild switch --flake .#thinkpad-fahze
+nh os build .                             # build without activating
+nh os switch .                            # build and activate
+nh os boot .                              # activate at next boot (kernel, initrd changes)
 nix fmt                                   # format the tree
 ```
 
