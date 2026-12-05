@@ -32,7 +32,6 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("wl-paste --type image --watch cliphist store") -- clipboard store image data
 	hl.exec_cmd("rm '$XDG_CACHE_HOME/cliphist/db'")
 	hl.exec_cmd(batterynotify)
-	hl.exec_cmd("polkit-agent-helper-1")
 end)
 
 hl.config({
