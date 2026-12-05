@@ -34,7 +34,6 @@ reworked for a single laptop. See [Credits](#credits).
 | `modules/dev/` | Docker and language toolchains |
 | `secrets/`, `.sops.yaml` | Encrypted secrets and their recipients |
 | `docs/INSTALL.md` | Installation guide (French) |
-| `old/` | Upstream assets kept for later |
 
 Most choices are variables in [`hosts/thinkpad-fahze/variables.nix`](../hosts/thinkpad-fahze/variables.nix)
 (desktop, bar, terminal, editor, browser, keyboard layouts, locale, theme...).
