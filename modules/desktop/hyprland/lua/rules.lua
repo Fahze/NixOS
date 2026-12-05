@@ -5,15 +5,6 @@ hl.layer_rule({
 	ignore_alpha = 0.7,
 })
 
--- Hyprpanel Menus
-hl.layer_rule({
-	match = {
-		namespace = "^(bar-.*|notifications-window|mediamenu|notificationsmenu|calendarmenu|audiomenu|networkmenu|energymenu|dashboardmenu)$",
-	},
-	blur = true,
-	ignore_alpha = 0.7,
-})
-
 -- Waybar (minimal theme: semi-transparent floating islands)
 hl.layer_rule({
 	match = { namespace = "^(waybar)$" },
@@ -89,7 +80,7 @@ hl.window_rule({
 	float = true,
 })
 hl.window_rule({
-	match = { class = "^(kitty|[Aa]lacritty|org.wezfurlong.wezterm)$" },
+	match = { class = "^(kitty)$" },
 	opacity = "0.80 0.70",
 })
 hl.window_rule({
