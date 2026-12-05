@@ -1,6 +1,5 @@
 {
   lib,
-  self,
   inputs,
   host,
   pkgs,
@@ -101,7 +100,6 @@ in
     LC_TIME = "${regionalLocale}";
   };
   environment.variables = {
-    templates = "${self}/dev-shells";
     NIXOS_OZONE_WL = "1";
 
     # These are the defaults, and xdg.enable does set them, but due to load
