@@ -57,10 +57,10 @@ hl.bind("ALT + return", hl.dsp.window.fullscreen()) -- toggle the window on focu
 hl.bind(mainMod .. " + ALT + L", hl.dsp.exec_cmd("loginctl lock-session"))
 hl.bind(mainMod .. " + CTRL + L", hl.dsp.exec_cmd("loginctl lock-session"))
 hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("loginctl lock-session"))
-hl.bind(mainMod .. " + backspace", hl.dsp.exec_cmd("noctalia msg panel-toggle session || pkill -x wlogout || wlogout -b 5")) -- logout menu
+hl.bind(mainMod .. " + backspace", hl.dsp.exec_cmd("pkill -x wlogout || wlogout -b 5")) -- logout menu
 hl.bind(
 	"CONTROL + ESCAPE",
-	hl.dsp.exec_cmd('pkill "waybar|noctalia|wayle|.quickshell" || ' .. bar)
+	hl.dsp.exec_cmd("pkill waybar || " .. bar)
 ) -- toggle bar
 hl.bind(mainMod .. " + CTRL + mouse_down", hl.dsp.exec_cmd(zoom .. " in")) -- zoom in
 hl.bind(mainMod .. " + CTRL + mouse_up", hl.dsp.exec_cmd(zoom .. " out")) -- zoom out
@@ -89,10 +89,9 @@ hl.bind(mainMod .. " + G", hl.dsp.exec_cmd(launcher .. " games")) -- game launch
 -- hl.bind(mainMod .. " + tab", hl.dsp.exec_cmd(launcher .. " window")) # switch between desktop applications
 -- hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(launcher .. " file")) # brrwse system files
 hl.bind(mainMod .. " + ALT + K", hl.dsp.exec_cmd(keyboardswitch)) -- change keyboard layout
-hl.bind(mainMod .. " + SHIFT + A", hl.dsp.exec_cmd("noctalia msg panel-toggle control-center audio || pavucontrol")) -- audio panel
-hl.bind(mainMod .. " + SHIFT + M", hl.dsp.exec_cmd("noctalia msg panel-toggle control-center media")) -- media panel
-hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd("swaync-client -t -sw || noctalia msg panel-toggle control-center notifications")) -- notifications panel
-hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.exec_cmd("swaync-client -t -sw || noctalia msg panel-toggle control-center notifications")) -- notifications panel
+hl.bind(mainMod .. " + SHIFT + A", hl.dsp.exec_cmd("pavucontrol")) -- audio panel
+hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd("swaync-client -t -sw")) -- notifications panel
+hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.exec_cmd("swaync-client -t -sw")) -- notifications panel
 hl.bind(mainMod .. " + ALT + G", hl.dsp.exec_cmd(gamemode)) -- disable hypr effects for gamemode
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd(clipmanager)) -- Clipboard Manager
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(rofimusic)) -- online music

@@ -9,7 +9,6 @@ let
   vars = import ../../../hosts/${host}/variables.nix;
   palette = import ../../themes/palette.nix { inherit host lib; };
   inherit (vars)
-    bar
     browser
     terminal
     editor
@@ -86,14 +85,7 @@ in
 
             mainMod = "SUPER"
             launcher = "${getExe launcher}"
-            bar = "${
-              if bar == "wayle" then
-                "wayle shell"
-              else if bar == "waybar" then
-                getExe waybarSwitch
-              else
-                bar
-            }"
+            bar = "${getExe waybarSwitch}"
             term = "${terminal}"
             editor = "${editorCommand}"
             browser = "${browser}"

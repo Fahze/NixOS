@@ -1,14 +1,10 @@
 {
-  host,
   inputs,
   config,
-  lib,
   pkgs,
   ...
 }:
 let
-  inherit (lib) optional;
-  inherit (import ../../../hosts/${host}/variables.nix) bar;
   # nixpkgs the hyprland flake is built against (not followed, to keep its cachix)
   hyprlandPkgs = inputs.hyprland.inputs.nixpkgs.legacyPackages.${pkgs.stdenv.hostPlatform.system};
 in
@@ -16,13 +12,13 @@ in
   imports = [
     ../../themes/catppuccin # Catppuccin GTK and QT themes
     ./variables.nix
-    ./programs/${bar}
+    ./programs/waybar
+    ./programs/swaync
     ./programs/wlogout
     ./programs/rofi
     ./programs/hypridle
     ./programs/hyprlock
-  ]
-  ++ optional (bar == "waybar") ./programs/swaync;
+  ];
 
   # Dependencies
   environment.systemPackages = with pkgs; [
