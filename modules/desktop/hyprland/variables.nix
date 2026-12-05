@@ -25,11 +25,7 @@ let
   editorCommands = {
     vscode = "code";
     zed = "zeditor";
-    helix = "${terminal} -e hx";
     neovim = "${terminal} -e nvim";
-    nixvim = "${terminal} -e nvim";
-    nvchad = "${terminal} -e nvim";
-    doom-emacs = "emacs";
   };
   editorCommand = editorCommands.${editor} or "code";
 

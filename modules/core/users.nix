@@ -17,7 +17,7 @@ let
   # $EDITOR must be a terminal editor. Hosts without terminalEditor keep the previous rule.
   terminalEditor =
     vars.terminalEditor or (
-      if (editor == "nixvim" || editor == "neovim" || editor == "nvchad") then
+      if editor == "neovim" then
         "nvim"
       else if editor == "vscode" then
         "code"
