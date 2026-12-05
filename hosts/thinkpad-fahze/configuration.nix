@@ -31,7 +31,6 @@ in
     # ../../modules/core/virtualisation.nix
 
     # Optional
-    # ../../modules/hardware/drives # My personal drives
     ../../modules/hardware/laptop.nix
     ../../modules/dev/docker.nix
     ../../modules/dev/languages.nix
