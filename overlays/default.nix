@@ -1,13 +1,5 @@
-{ host, inputs, ... }:
+{ inputs, ... }:
 {
-  # Overlay custom derivations into nixpkgs so you can use pkgs.<name>
-  additions =
-    final: _prev:
-    import ../pkgs {
-      pkgs = final;
-      inherit host;
-    };
-
   # https://wiki.nixos.org/wiki/Overlays
   modifications = final: prev: {
     stable = import inputs.nixpkgs-stable {

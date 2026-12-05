@@ -7,7 +7,6 @@
     proton-vpn
     gitkraken
     # github-desktop
-    # pokego # Overlayed
 
     libreoffice
     hunspell
