@@ -1,7 +1,6 @@
 {
   lib,
   pkgs,
-  self,
   ...
 }:
 {
@@ -64,8 +63,10 @@
             # home-manager's vscode module refuses to overwrite a target file that
             # changed outside its control (see modules/programs/vscode/mkVscodeModule.nix
             # in the home-manager source, immutableUserSettingsOperation).
-            userSettings = config.lib.file.mkOutOfStoreSymlink "${self}/modules/programs/editor/vscode/settings.json";
-            keybindings = config.lib.file.mkOutOfStoreSymlink "${self}/modules/programs/editor/vscode/keybindings.json";
+            # Point at the live repo on disk, not `${self}`: a flake copies itself
+            # into an immutable store path, so VS Code could not save its edits.
+            userSettings = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/NixOS/modules/programs/editor/vscode/settings.json";
+            keybindings = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/NixOS/modules/programs/editor/vscode/keybindings.json";
           };
         };
       }
