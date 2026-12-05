@@ -53,7 +53,7 @@ in
         "root"
         "@wheel"
       ]; # Required by Cachix to be used as non-root user
-      accept-flake-config = true;
+      accept-flake-config = false;
       builders-use-substitutes = true;
       download-buffer-size = 200000000;
       auto-optimise-store = true; # May make rebuilds longer but less size
