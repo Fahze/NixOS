@@ -9,6 +9,7 @@
     # github-desktop
 
     libreoffice
+    onlyoffice-desktopeditors
     hunspell
     hunspellDicts.fr-any
     hunspellDicts.en_GB-ise
