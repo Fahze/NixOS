@@ -10,6 +10,10 @@
       # Normal Fonts
       noto-fonts
       noto-fonts-color-emoji
+
+      # Microsoft fonts, for faithful rendering of Office documents
+      corefonts # Arial, Times New Roman, Verdana...
+      vista-fonts # Calibri, Cambria, Consolas...
     ];
     fontconfig = {
       enable = true;
