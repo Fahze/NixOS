@@ -7,6 +7,7 @@
     devmon.enable = true; # For Mounting USB & More
     gvfs.enable = true; # For Mounting USB & More
     udisks2.enable = true; # For Mounting USB & More
+    usbmuxd.enable = true; # iPhone access over USB (gvfs AFC backend)
 
     # Userspace CPU Scheduler for Improved Latency for Gaming (Hardware Specific)
     # services.scx = {
