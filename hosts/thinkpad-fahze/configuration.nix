@@ -37,6 +37,7 @@ in
     ../../modules/hardware/video/amdgpu.nix
     ../../modules/desktop/hyprland
     ../../modules/programs/browser/${vars.browser}
+    ../../modules/programs/browser/brave # Available alongside the default browser
     ../../modules/programs/terminal/${vars.terminal}
     ../../modules/programs/editor/vscode # default editor (editor = "vscode")
     ../../modules/programs/editor/zed

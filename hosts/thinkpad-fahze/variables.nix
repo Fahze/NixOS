@@ -13,7 +13,7 @@
   terminal = "kitty"; # kitty (only terminal module)
   editor = "vscode"; # vscode, zed, neovim
   terminalEditor = "nvim"; # $EDITOR: used by git commit, sudoedit... (must run in a terminal)
-  browser = "zen-beta"; # zen-beta (only browser module)
+  browser = "zen-beta"; # zen-beta, brave
   fileManager = "thunar"; # thunar, lf
   shell = "zsh"; # bash, zsh
   games = true; # Enable/Disable gaming module
